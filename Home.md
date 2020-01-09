@@ -1,5 +1,5 @@
 ### Artificial Intelligence is powerful.
-### Trust in AI machines is critical.
+## Trust in AI machines is critical.
 
 
 
